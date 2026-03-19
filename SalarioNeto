@@ -1,0 +1,7 @@
+run:
+Ingresa el salario bruto: 1000
+Ingresa el porcentaje de impuestos: 7
+Ingresa las deducciones adicionales: 5
+Impuesto: 70.0
+Salario Neto: 925.0
+BUILD SUCCESSFUL (total time: 17 seconds)

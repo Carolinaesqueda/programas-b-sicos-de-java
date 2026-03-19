@@ -1,0 +1,6 @@
+run:
+Ingrese el primer n�mero: 10
+Ingrese el segundo n�mero: 6
+Ingrese el tercer n�mero: 9
+El promedio es: 8.333333333333334
+BUILD SUCCESSFUL (total time: 20 seconds)
